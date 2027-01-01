@@ -1,0 +1,11 @@
+.vs/
+bin/
+obj/
+*.user
+*.suo
+.env
+.env.*
+secrets.json
+*.mdf
+*.ldf
+*.db
